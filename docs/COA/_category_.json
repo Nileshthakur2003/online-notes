@@ -1,0 +1,8 @@
+{
+  "label": "COA",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Computer Organization and Architecture"
+  }
+}
